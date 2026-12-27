@@ -1,0 +1,28 @@
+[project]
+name = "prueba-tecnica-riesgo-credito"
+version = "0.1.0"
+description = "Prueba técnica de riesgo de crédito: modelo de calificación, comparación de puntajes y monitoreo macroeconómico"
+readme = "README.md"
+authors = [
+    { name = "DavinsonA", email = "arteagadavinson@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "openpyxl>=3.1.5",
+    "pandas>=3.1.2",
+    "scikit-learn>=1.10.0",
+]
+
+[project.scripts]
+prueba-tecnica-riesgo-credito = "prueba_tecnica_riesgo_credito:main"
+
+[build-system]
+requires = ["uv_build>=0.11.25,<0.12.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "pytest>=9.2.0",
+    "ruff>=0.17.8",
+]
