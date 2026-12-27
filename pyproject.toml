@@ -14,7 +14,7 @@ dependencies = [
 ]
 
 [project.scripts]
-prueba-tecnica-riesgo-credito = "prueba_tecnica_riesgo_credito:main"
+prueba-tecnica-riesgo-credito = "credit_risk:main"
 
 [build-system]
 requires = ["uv_build>=0.11.25,<0.12.0"]
@@ -26,3 +26,6 @@ dev = [
     "pytest>=9.2.0",
     "ruff>=0.17.8",
 ]
+
+[tool.uv.build-backend]
+module-name = "credit_risk"
