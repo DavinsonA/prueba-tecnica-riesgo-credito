@@ -9,7 +9,7 @@ CUTS = {
     "PORCEND": [-np.inf, 0.556, 0.974, np.inf],
     "Ingresos": [-np.inf, 9200, 12900, np.inf],
     "GastosFamiliares": [-np.inf, 6160, np.inf],
-    "Edad": [-np.inf, 26, np.inf],
+    "Edad": [-np.inf, 26, 33, 41, np.inf],
     "TiempoActividadAnios": [-np.inf, 2, np.inf],
     "ExperienciaSectorFinanciero": [-np.inf, 0, np.inf],
     "Obligaciones_SistemaFro": [-np.inf, 0, np.inf],
@@ -23,7 +23,13 @@ CATEGORY_GROUPS = {
         "UNIVERSITARIO": "UNIVERSITARIO O MÁS",
         "ESPECIALIZACIÓN": "UNIVERSITARIO O MÁS",
     },
-    "Estado_Civil": {"OTROS": "OTROS"},
+    "Estado_Civil": {
+        "SOLTERO": "SOLTERO",
+        "CASADO": "CASADO",
+        "OTROS": "OTROS",
+        "DIVORCIADO": "DIVORCIADO O VIUDO",
+        "VIUDO": "DIVORCIADO O VIUDO",
+    },
     "Genero": {"FEMENINO": "FEMENINO", "MASCULINO": "MASCULINO"},
     "Tipo_Vivienda": {"FAMILIAR": "FAMILIAR"},
 }
