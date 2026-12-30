@@ -13,7 +13,7 @@ Solución de una prueba técnica de ciencia de datos en riesgo de crédito para 
 | 1 | Incumplimiento definido con `Mora60` | 504 malos de 4.315 (11,7 %) | `parte_1/02` |
 | 1 | Modelo de cuatro variables, medido en clientes posteriores | AUC 0,621 (0,578 a 0,661), con 203 malos | `parte_1/05` |
 | 1 | Dos niveles de riesgo | 8,7 % y 17,8 % de malos en la prueba | `parte_1/06` |
-| 1 | Política recomendada: cupo ajustado por riesgo | Reduce la pérdida 28 % frente a dar el mismo cupo | `parte_1/06` |
+| 1 | Política recomendada: ofrecer el producto solo al nivel bajo | Reduce la pérdida 55 % frente a aprobar a todos con el mismo cupo, dejando de atender al 40 % | `parte_1/06` |
 | 2 | Ningún puntaje separa buenos de malos | AUC 0,499 (0,496 a 0,503) y 0,502 (0,498 a 0,505) | `parte_2/02` |
 | 2 | Si hay que elegir, `PuntajeAB`, por cobertura | 100 % frente a 93,4 %, 85,5 % y 86,9 % | `parte_2/04` |
 
