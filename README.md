@@ -1,9 +1,10 @@
 # Prueba técnica: Científico de Datos en Riesgo de Crédito
 
-Solución de una prueba técnica de ciencia de datos en riesgo de crédito para una entidad financiera colombiana. Este repositorio contiene las dos partes de análisis de datos:
+Solución de una prueba técnica de ciencia de datos en riesgo de crédito para una entidad financiera colombiana. La prueba tiene tres focos:
 
 1. Modelo de calificación de clientes para un producto nuevo de consumo.
 2. Comparación de dos puntajes propuestos para definir el nivel de provisión.
+3. Variables macroeconómicas de interés para el monitoreo de un producto de consumo.
 
 ## Resultados de interés
 
